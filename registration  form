@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Registration Form</title>
+</head>
+
+<body>
+    <h1>Kabarak University Registration Form</h1>
+    <p>Please fill in the details below to register.</p>
+
+    <form>
+        <!-- Personal Details -->
+        First Name:
+        <input type="text" name="firstname"><br><br>
+
+        Last Name:
+        <input type="text" name="lastname"><br><br>
+
+        Email:
+        <input type="email" name="email"><br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label><br>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br><br>
+
+        <!-- Subjects -->
+        <label>Subjects:</label><br>
+        <input type="checkbox" id="maths" name="subjects" value="Maths">
+        <label for="maths">Maths</label><br>
+
+        <input type="checkbox" id="english" name="subjects" value="English">
+        <label for="english">English</label><br>
+
+        <input type="checkbox" id="kiswahili" name="subjects" value="Kiswahili">
+        <label for="kiswahili">Kiswahili</label><br>
+
+        <input type="checkbox" id="cre" name="subjects" value="CRE">
+        <label for="cre">CRE</label><br><br>
+
+        <!-- County -->
+        <label for="county">County:</label><br>
+        <select name="county" id="county">
+            <option value="Nakuru">Nakuru</option>
+            <option value="Nairobi">Nairobi</option>
+            <option value="Nandi">Nandi</option>
+        </select><br><br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+    </form>
+</body>
+</html>
